@@ -1,0 +1,30 @@
+Metric,Value
+Planned Control/Treatment Allocation,50:50 (assumed)
+Significance Level (Alpha),0.05
+Minimum Practical Lift (pp) - Illustrative,0.5
+Absolute Lift (pp),1.027636327300014
+Relative Lift (%),13.780076443451058
+Conversion Z-Test P-Value,2.431293164594568e-05
+95% CI Lower - Absolute Lift (pp),0.5506797238318145
+95% CI Upper - Absolute Lift (pp),1.5047180587247282
+Accepted Sample SRM P-Value,0.12109967415747193
+Original Sample SRM P-Value,0.16838308980740627
+Revenue Welch T-Test P-Value,0.005192137733057307
+Revenue Difference (GBP),0.5820514535137127
+Revenue Bootstrap CI Lower (GBP),0.1394667725041166
+Revenue Bootstrap CI Upper (GBP),0.982665718708578
+Cost Welch T-Test P-Value,0.2716769608110915
+Cost Difference (GBP),-0.032897118216329346
+Cost 95% CI Lower (GBP),-0.09155569072523448
+Cost 95% CI Upper (GBP),0.02576145429257578
+ROAS Difference,0.14520517107461695
+ROAS Bootstrap CI Lower,0.044219761841574313
+ROAS Bootstrap CI Upper,0.24239416246729006
+Estimated MDE (pp),0.6748218691487778
+Relative MDE (%),9.049015391480857
+Exclusion Rate Test P-Value,0.06422141501527112
+Assignment Balance P-Value - channel,0.4620540346428479
+Assignment Balance P-Value - customer_segment,0.8773969987339755
+Assignment Balance P-Value - device_type,0.5255129473030673
+Assignment Balance P-Value - country,0.22250955606464184
+Assignment Balance P-Value - campaign_name,0.6284302677613136
