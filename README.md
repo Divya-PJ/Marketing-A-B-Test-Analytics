@@ -289,7 +289,7 @@ Marketing_AB_Test_Project/
 │   └── clean_marketing_ab.csv
 ├── rejected/
 ├── python/
-│   ├── Marketing_AB_Test_Project(3).ipynb
+│   ├── Marketing_AB_Test_Project.ipynb
 │   ├── marketing_ab_pipeline.py
 │   └── requirements.txt
 ├── sql/
