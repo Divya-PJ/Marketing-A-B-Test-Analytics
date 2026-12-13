@@ -1,0 +1,63 @@
+SQL ENVIRONMENT AND LOADING DOCUMENTATION
+
+DATABASE ENVIRONMENT
+
+Database Platform: Microsoft SQL Server 2022
+Product Version: 16.0.1000.6
+Edition: Developer Edition (64-bit)
+Database Name: Marketing_AB_Test
+Database Management Tool: SQL Server Management Studio (SSMS)
+Import Provider: Microsoft OLE DB Driver for SQL Server
+
+SOURCE DATASET
+
+Source File: processed/clean_marketing_ab.csv
+Original Input Records: 50,000
+Accepted Records: 49,531
+Rejected Records: 330
+Review Records: 139
+Imported Columns: 18
+
+LOADING PROCESS
+
+1. Created a dedicated SQL Server database named Marketing_AB_Test.
+
+2. Created a staging table named stg.MarketingABParticipants.
+
+3. Imported 49,531 cleaned records using the SQL Server Import and Export Wizard.
+
+4. Performed pre-promotion validation, including duplicate checks, mandatory fields, numeric rules, category validation, attribution flags and reconciliation with Python results.
+
+5. Created the final participant table dbo.MarketingABParticipants with primary key and business-rule constraints.
+
+6. Created the load audit table dbo.MarketingABLoadAudit to record promotion runs.
+
+7. Promoted validated staging records using dbo.usp_ControlledPromotion with a transactional full-refresh approach.
+
+8. Tested the promotion procedure twice and confirmed that no duplicate participant records were introduced.
+
+DATA RECONCILIATION RESULTS
+
+Staging Records: 49,531
+Final Records: 49,531
+Unique Participants: 49,531
+Control Participants: 24,593
+Treatment Participants: 24,938
+Latest Load Status: Success
+
+SQL REPORTING VIEWS
+
+View 1: dbo.vw_ExperimentSummary
+View 2: dbo.vw_FunnelChannel
+View 3: dbo.vw_SegmentDeviceCountry
+View 4: dbo.vw_DailyTrendDataQuality
+
+All four reporting views were verified against the Python analysis totals.
+
+LOADING LIMITATIONS
+
+The initial CSV import was performed manually using the SQL Server Import and Export Wizard without saving an SSIS package.
+
+The staging-to-final promotion is repeatable through the stored procedure, but reproducing the initial staging import requires repeating the documented import steps.
+
+Database credentials are not stored in the project SQL scripts.
