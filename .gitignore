@@ -1,0 +1,27 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+Thumbs.db
+.DS_Store
+
+# Power BI temporary files
+*.pbit.tmp
