@@ -125,7 +125,7 @@ The workflow included:
 
 **Key Python Files**
 
-- `python/Marketing_AB_Test_Project(3).ipynb` — Jupyter notebook containing the analysis.
+- `python/Marketing_AB_Test_Project.ipynb` — Jupyter notebook containing the analysis.
 - `python/marketing_ab_pipeline.py` — standalone data-processing pipeline.
 - `python/requirements.txt` — Python dependencies.
 - `processed/clean_marketing_ab.csv` — cleaned dataset used for SQL analysis.
