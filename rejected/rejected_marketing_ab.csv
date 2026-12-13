@@ -1,0 +1,331 @@
+participant_id,event_date,experiment_group,channel,customer_segment,device_type,impressions,clicks,converted,revenue_gbp,campaign_cost_gbp,eligible_for_test,country,campaign_name,source_row_number,original_event_date,rejection_reason,review_reason,conversion_without_click_flag
+U0000106,,Treatment,Email,At Risk,Tablet,3,0,0,0.0,0.56,1,France,Campaign C,107,bad-date,INVALID_DATE,,0
+U0000249,,Treatment,Social,At Risk,Mobile,5,0,0,0.0,8.99,1,Ireland,Campaign A,250,bad-date,INVALID_DATE,,0
+U0000316,,Control,Paid Search,Returning,Mobile,2,0,0,0.0,3.91,1,Ireland,Campaign A,317,bad-date,INVALID_DATE,,0
+U0000763,,Treatment,Email,Returning,Desktop,3,0,0,0.0,1.52,1,Germany,Campaign A,764,bad-date,INVALID_DATE,,0
+U0000873,2026-01-23,Treatment,SMS,New,Tablet,6,-1,0,0.0,2.38,1,Ireland,Campaign B,874,2026-01-23,NEGATIVE_CLICKS,,0
+U0001514,2026-02-13,Control,Email,Loyal,Mobile,7,-1,0,0.0,12.1,1,France,Campaign A,1515,2026-02-13,NEGATIVE_CLICKS,,0
+U0001551,,Treatment,Social,Loyal,Mobile,4,0,0,0.0,6.93,1,Germany,Campaign C,1552,bad-date,INVALID_DATE,,0
+U0001852,2026-02-21,Control,Social,At Risk,Desktop,2,-1,0,0.0,0.63,1,Ireland,Campaign D,1853,2026-02-21,NEGATIVE_CLICKS,,0
+U0002022,2026-01-28,Control,SMS,New,Desktop,5,-1,0,0.0,6.67,1,Germany,Campaign A,2023,2026-01-28,NEGATIVE_CLICKS,,0
+U0002241,2026-03-16,Control,Email,At Risk,Mobile,4,-1,0,0.0,7.11,1,France,Campaign D,2242,2026-03-16,NEGATIVE_CLICKS,,0
+U0002272,,Control,SMS,Loyal,Desktop,2,0,1,23.34,0.95,1,Germany,Campaign B,2273,bad-date,INVALID_DATE,,1
+U0002854,2026-02-03,Control,Social,Returning,Mobile,7,-1,0,0.0,1.07,1,Ireland,Campaign A,2855,2026-02-03,NEGATIVE_CLICKS,,0
+U0003146,,Treatment,Paid Search,Returning,Mobile,8,1,0,0.0,3.62,1,France,Campaign A,3147,bad-date,INVALID_DATE,,0
+U0003408,2026-03-02,Treatment,Paid Search,Returning,Desktop,5,-1,0,0.0,9.35,1,France,Campaign D,3409,2026-03-02,NEGATIVE_CLICKS,,0
+U0003441,,Control,SMS,New,Mobile,2,0,0,0.0,2.29,1,UK,Campaign D,3442,bad-date,INVALID_DATE,,0
+U0003551,,Control,Email,At Risk,Desktop,8,2,1,29.88,7.32,1,UK,Campaign A,3552,bad-date,INVALID_DATE,,0
+U0003662,2026-01-29,Control,Paid Search,Loyal,Tablet,1,-1,0,0.0,0.68,1,Ireland,Campaign A,3663,2026-01-29,NEGATIVE_CLICKS,,0
+U0003728,,Control,Paid Search,Loyal,Desktop,4,1,0,0.0,1.56,1,Germany,Campaign A,3729,bad-date,INVALID_DATE,,0
+U0004126,2026-03-25,Control,Paid Search,Returning,Mobile,4,-1,0,0.0,4.89,1,UK,Campaign C,4127,2026-03-25,NEGATIVE_CLICKS,,0
+U0004193,,Control,Paid Search,Returning,Desktop,2,0,0,0.0,2.32,1,Germany,Campaign D,4194,bad-date,INVALID_DATE,,0
+U0004370,2026-02-11,Treatment,Paid Search,New,Desktop,2,-1,0,0.0,3.02,1,France,Campaign B,4371,2026-02-11,NEGATIVE_CLICKS,,0
+U0004394,2026-01-02,Treatment,Email,Returning,Mobile,6,-1,0,0.0,7.43,1,Germany,Campaign D,4395,2026-01-02,NEGATIVE_CLICKS,,0
+U0004987,,Treatment,Social,At Risk,Mobile,6,1,0,0.0,9.19,1,UK,Campaign D,4988,bad-date,INVALID_DATE,,0
+U0005232,2026-01-28,Treatment,Paid Search,Loyal,Desktop,5,-1,0,0.0,1.54,1,UK,Campaign A,5233,2026-01-28,NEGATIVE_CLICKS,,0
+U0005234,,Control,Paid Search,Loyal,Desktop,3,0,0,0.0,5.57,1,France,Campaign D,5235,bad-date,INVALID_DATE,,0
+U0005274,,Treatment,Social,Returning,Mobile,2,0,0,0.0,3.33,1,Ireland,Campaign C,5275,bad-date,INVALID_DATE,,0
+U0005300,2026-03-08,Control,Email,Returning,Desktop,7,-1,0,0.0,8.96,1,Ireland,Campaign D,5301,2026-03-08,NEGATIVE_CLICKS,,0
+U0005308,,Treatment,Social,New,Tablet,5,1,0,0.0,7.62,1,Germany,Campaign C,5309,bad-date,INVALID_DATE,,0
+U0005462,2026-03-28,Control,Email,New,Mobile,1,-1,0,0.0,1.1,1,UK,Campaign B,5463,2026-03-28,NEGATIVE_CLICKS,,0
+U0005840,2026-03-01,Control,Email,Returning,Mobile,1,-1,0,0.0,0.85,1,Ireland,Campaign C,5841,2026-03-01,NEGATIVE_CLICKS,,0
+U0006017,,Treatment,Social,Loyal,Mobile,6,2,0,0.0,10.0,1,France,Campaign C,6018,bad-date,INVALID_DATE,,0
+U0006354,,Treatment,Display,New,Mobile,8,0,0,0.0,6.17,1,UK,Campaign A,6355,bad-date,INVALID_DATE,,0
+U0006438,,Control,Paid Search,New,Desktop,3,1,0,0.0,5.37,1,UK,Campaign A,6439,bad-date,INVALID_DATE,,0
+U0006826,2026-02-26,Treatment,Paid Search,Loyal,Mobile,3,-1,0,0.0,5.35,1,France,Campaign A,6827,2026-02-26,NEGATIVE_CLICKS,,0
+U0007054,,Treatment,Social,New,Desktop,6,2,0,0.0,5.21,1,France,Campaign A,7055,bad-date,INVALID_DATE,,0
+U0007180,2026-02-09,Control,Email,New,Mobile,2,-1,0,0.0,0.58,1,France,Campaign D,7181,2026-02-09,NEGATIVE_CLICKS,,0
+U0007313,,Treatment,Paid Search,At Risk,Mobile,4,0,0,0.0,3.6,1,UK,Campaign A,7314,bad-date,INVALID_DATE,,0
+U0007336,2026-02-14,Control,SMS,At Risk,Mobile,6,-1,0,0.0,10.7,1,Germany,Campaign B,7337,2026-02-14,NEGATIVE_CLICKS,,0
+U0007489,2026-03-07,Control,Social,Returning,Mobile,5,-1,0,0.0,3.81,1,UK,Campaign A,7490,2026-03-07,NEGATIVE_CLICKS,,0
+U0007609,2026-02-05,Control,Email,At Risk,Mobile,8,-1,0,0.0,8.26,1,UK,Campaign A,7610,2026-02-05,NEGATIVE_CLICKS,,0
+U0008056,,Control,Display,Returning,Desktop,5,0,0,0.0,2.97,1,UK,Campaign D,8057,bad-date,INVALID_DATE,,0
+U0008254,2026-03-23,Treatment,SMS,Returning,Tablet,3,-1,0,0.0,2.31,1,France,Campaign C,8255,2026-03-23,NEGATIVE_CLICKS,,0
+U0008258,2026-03-26,Control,Social,Returning,Mobile,6,-1,0,0.0,0.73,1,UK,Campaign C,8259,2026-03-26,NEGATIVE_CLICKS,,0
+U0008461,2026-01-20,Control,Email,New,Desktop,8,-1,0,0.0,3.97,1,Germany,Campaign C,8462,2026-01-20,NEGATIVE_CLICKS,,0
+U0008497,,Control,Display,Returning,Mobile,6,1,0,0.0,10.26,1,Germany,Campaign D,8498,bad-date,INVALID_DATE,,0
+U0008512,2026-02-27,Treatment,Paid Search,Loyal,Mobile,2,-1,0,0.0,3.73,1,Ireland,Campaign D,8513,2026-02-27,NEGATIVE_CLICKS,,0
+U0008873,2026-02-24,Control,Email,Returning,Mobile,4,-1,0,0.0,3.77,1,UK,Campaign A,8874,2026-02-24,NEGATIVE_CLICKS,,0
+U0008996,,Control,Paid Search,Returning,Mobile,5,0,0,0.0,3.25,1,Germany,Campaign A,8997,bad-date,INVALID_DATE,,0
+U0009113,2026-02-17,Control,SMS,Returning,Mobile,7,-1,1,85.9,4.76,1,France,Campaign A,9114,2026-02-17,NEGATIVE_CLICKS,,0
+U0009177,2026-02-19,Control,Email,Loyal,Mobile,1,-1,0,0.0,1.49,1,France,Campaign D,9178,2026-02-19,NEGATIVE_CLICKS,,0
+U0009476,2026-01-29,Control,SMS,At Risk,Mobile,4,-1,0,0.0,6.28,1,France,Campaign B,9477,2026-01-29,NEGATIVE_CLICKS,,0
+U0009537,,Treatment,Social,New,Mobile,3,1,0,0.0,4.53,1,France,Campaign A,9538,bad-date,INVALID_DATE,,0
+U0009625,2026-03-11,Treatment,Paid Search,New,Desktop,4,-1,0,0.0,2.22,1,France,Campaign D,9626,2026-03-11,NEGATIVE_CLICKS,,0
+U0009737,,Control,Email,New,Mobile,4,0,0,0.0,6.41,1,France,Campaign C,9738,bad-date,INVALID_DATE,,0
+U0009994,,Treatment,Display,At Risk,Mobile,1,0,0,0.0,0.62,1,UK,Campaign B,9995,bad-date,INVALID_DATE,,0
+U0010050,,Control,Email,Loyal,Mobile,1,0,1,37.23,1.3,1,Germany,Campaign D,10051,bad-date,INVALID_DATE,,1
+U0010172,2026-01-08,Control,SMS,New,Mobile,1,-1,0,0.0,0.76,1,Germany,Campaign B,10173,2026-01-08,NEGATIVE_CLICKS,,0
+U0010336,2026-02-17,Treatment,Social,New,Desktop,1,-1,0,0.0,1.7,1,France,Campaign B,10337,2026-02-17,NEGATIVE_CLICKS,,0
+U0010856,,Treatment,Paid Search,Loyal,Mobile,7,0,1,52.35,10.19,1,UK,Campaign A,10857,bad-date,INVALID_DATE,,1
+U0010861,,Treatment,Social,At Risk,Mobile,5,2,0,0.0,6.97,1,Germany,Campaign C,10862,bad-date,INVALID_DATE,,0
+U0011100,2026-03-12,Treatment,Social,New,Tablet,7,-1,0,0.0,8.26,1,Germany,Campaign A,11101,2026-03-12,NEGATIVE_CLICKS,,0
+U0011147,2026-03-20,Treatment,Social,New,Desktop,4,-1,0,0.0,3.44,1,Ireland,Campaign B,11148,2026-03-20,NEGATIVE_CLICKS,,0
+U0011642,2026-02-03,Control,Display,New,Mobile,6,-1,0,0.0,9.14,1,France,Campaign A,11643,2026-02-03,NEGATIVE_CLICKS,,0
+U0011747,2026-02-07,Control,Display,Returning,Desktop,4,-1,0,0.0,3.13,1,Ireland,Campaign C,11748,2026-02-07,NEGATIVE_CLICKS,,0
+U0011823,,Treatment,SMS,New,Desktop,7,1,0,0.0,1.76,1,Ireland,Campaign C,11824,bad-date,INVALID_DATE,,0
+U0011886,,Control,Social,New,Desktop,6,1,0,0.0,5.95,1,France,Campaign B,11887,bad-date,INVALID_DATE,,0
+U0012011,2026-01-05,Control,SMS,New,Tablet,2,-1,0,0.0,3.16,1,France,Campaign B,12012,2026-01-05,NEGATIVE_CLICKS,,0
+U0012017,2026-01-03,Control,Display,Returning,Tablet,2,-1,0,0.0,2.48,1,UK,Campaign C,12018,2026-01-03,NEGATIVE_CLICKS,,0
+U0012116,2026-02-08,Control,Display,Returning,Mobile,7,-1,0,0.0,12.15,1,UK,Campaign C,12117,2026-02-08,NEGATIVE_CLICKS,,0
+U0012132,,Treatment,Display,Returning,Mobile,8,2,0,0.0,7.95,1,UK,Campaign B,12133,bad-date,INVALID_DATE,,0
+U0012456,2026-02-24,Treatment,Paid Search,Returning,Desktop,1,-1,0,0.0,0.99,1,Germany,Campaign C,12457,2026-02-24,NEGATIVE_CLICKS,,0
+U0012540,,Treatment,Paid Search,New,Mobile,8,0,0,0.0,7.21,1,Ireland,Campaign D,12541,bad-date,INVALID_DATE,,0
+U0012756,2026-03-16,Control,Email,Loyal,Mobile,2,-1,0,0.0,2.13,1,Ireland,Campaign D,12757,2026-03-16,NEGATIVE_CLICKS,,0
+U0012904,,Control,Paid Search,Returning,Mobile,1,0,0,0.0,0.73,1,Ireland,Campaign D,12905,bad-date,INVALID_DATE,,0
+U0013204,2026-02-27,Control,Email,Loyal,Desktop,8,-1,0,0.0,7.93,1,Germany,Campaign D,13205,2026-02-27,NEGATIVE_CLICKS,,0
+U0013282,,Treatment,Display,At Risk,Mobile,7,2,0,0.0,6.72,1,Germany,Campaign A,13283,bad-date,INVALID_DATE,,0
+U0013326,2026-01-07,Treatment,Paid Search,New,Tablet,5,-1,0,0.0,6.23,1,UK,Campaign B,13327,2026-01-07,NEGATIVE_CLICKS,,0
+U0013539,,Treatment,Paid Search,Returning,Mobile,5,0,0,0.0,9.23,1,UK,Campaign B,13540,bad-date,INVALID_DATE,,0
+U0013642,2026-01-03,Treatment,Social,Returning,Desktop,4,-1,0,0.0,5.82,1,Germany,Campaign B,13643,2026-01-03,NEGATIVE_CLICKS,,0
+U0013719,2026-03-02,Treatment,Email,Loyal,Mobile,5,-1,0,0.0,7.4,1,Germany,Campaign B,13720,2026-03-02,NEGATIVE_CLICKS,,0
+U0013730,2026-03-03,Control,Social,At Risk,Mobile,6,-1,0,0.0,1.43,1,UK,Campaign C,13731,2026-03-03,NEGATIVE_CLICKS,,0
+U0013925,,Control,Social,New,Mobile,4,0,0,0.0,5.77,1,Ireland,Campaign A,13926,bad-date,INVALID_DATE,,0
+U0014444,2026-01-25,Control,Paid Search,Returning,Mobile,7,-1,0,0.0,6.05,1,Ireland,Campaign C,14445,2026-01-25,NEGATIVE_CLICKS,,0
+U0014524,,Control,Paid Search,Loyal,Mobile,3,0,0,0.0,4.34,1,UK,Campaign D,14525,bad-date,INVALID_DATE,,0
+U0014658,,Control,Email,Loyal,Mobile,3,1,0,0.0,2.62,1,Ireland,Campaign D,14659,bad-date,INVALID_DATE,,0
+U0014672,,Treatment,Email,New,Mobile,4,0,0,0.0,2.2,1,France,Campaign A,14673,bad-date,INVALID_DATE,,0
+U0014698,2026-02-02,Treatment,Paid Search,Returning,Mobile,4,-1,0,0.0,3.12,1,France,Campaign A,14699,2026-02-02,NEGATIVE_CLICKS,,0
+U0014901,2026-01-16,Control,Email,Returning,Mobile,4,-1,0,0.0,2.56,1,UK,Campaign B,14902,2026-01-16,NEGATIVE_CLICKS,,0
+U0015135,,Treatment,Email,New,Desktop,1,0,0,0.0,1.42,1,France,Campaign D,15136,bad-date,INVALID_DATE,,0
+U0015292,2026-02-23,Control,Display,New,Mobile,6,-1,0,0.0,3.95,1,France,Campaign D,15293,2026-02-23,NEGATIVE_CLICKS,,0
+U0015364,,Control,Display,Loyal,Mobile,8,3,0,0.0,2.5,1,Ireland,Campaign B,15365,bad-date,INVALID_DATE,,0
+U0015629,2026-01-17,Treatment,SMS,At Risk,Tablet,5,-1,0,0.0,2.5,1,Ireland,Campaign C,15630,2026-01-17,NEGATIVE_CLICKS,,0
+U0015668,,Control,Email,Loyal,Tablet,4,2,0,0.0,2.26,1,Ireland,Campaign C,15669,bad-date,INVALID_DATE,,0
+U0015832,2026-01-15,Control,Paid Search,New,Mobile,7,-1,0,0.0,10.56,1,France,Campaign D,15833,2026-01-15,NEGATIVE_CLICKS,,0
+U0015858,,Control,Paid Search,New,Desktop,6,1,1,9.95,1.29,1,Ireland,Campaign B,15859,bad-date,INVALID_DATE,,0
+U0015998,2026-01-15,Treatment,Email,New,Tablet,7,-1,0,0.0,8.02,1,France,Campaign C,15999,2026-01-15,NEGATIVE_CLICKS,,0
+U0016054,,Treatment,Social,Loyal,Desktop,8,1,0,0.0,7.83,1,Germany,Campaign C,16055,bad-date,INVALID_DATE,,0
+U0016390,2026-03-01,Treatment,Display,New,Mobile,5,-1,0,0.0,8.38,1,Ireland,Campaign B,16391,2026-03-01,NEGATIVE_CLICKS,,0
+U0016803,2026-02-05,Treatment,Social,Loyal,Desktop,7,-1,1,50.52,4.93,1,Germany,Campaign D,16804,2026-02-05,NEGATIVE_CLICKS,,0
+U0016826,2026-03-09,Treatment,Display,Loyal,Mobile,5,-1,0,0.0,8.58,1,Germany,Campaign D,16827,2026-03-09,NEGATIVE_CLICKS,,0
+U0016878,,Control,Paid Search,At Risk,Mobile,1,0,0,0.0,0.86,1,UK,Campaign C,16879,bad-date,INVALID_DATE,,0
+U0016914,2026-03-24,Treatment,Social,New,Desktop,1,-1,1,45.72,1.88,1,UK,Campaign D,16915,2026-03-24,NEGATIVE_CLICKS,,0
+U0017016,,Treatment,Social,New,Mobile,6,1,0,0.0,7.82,1,Germany,Campaign B,17017,bad-date,INVALID_DATE,,0
+U0017310,,Treatment,Paid Search,New,Mobile,3,0,0,0.0,4.98,1,Germany,Campaign C,17311,bad-date,INVALID_DATE,,0
+U0017489,,Control,Paid Search,Loyal,Mobile,2,0,0,0.0,3.68,1,UK,Campaign B,17490,bad-date,INVALID_DATE,,0
+U0017576,,Treatment,Social,Loyal,Mobile,1,1,1,83.92,0.83,1,France,Campaign B,17577,bad-date,INVALID_DATE,,0
+U0017661,2026-01-12,Control,Social,New,Mobile,2,-1,0,0.0,1.42,1,UK,Campaign D,17662,2026-01-12,NEGATIVE_CLICKS,,0
+U0017704,,Treatment,Email,Returning,Desktop,3,0,0,0.0,3.41,1,UK,Campaign A,17705,bad-date,INVALID_DATE,,0
+U0017783,2026-02-27,Treatment,Email,Returning,Desktop,4,-1,1,44.57,4.61,1,Ireland,Campaign C,17784,2026-02-27,NEGATIVE_CLICKS,,0
+U0017859,,Control,Email,New,Desktop,1,1,0,0.0,1.24,1,France,Campaign D,17860,bad-date,INVALID_DATE,,0
+U0017860,,Control,Email,Loyal,Mobile,1,0,0,0.0,0.51,1,France,Campaign A,17861,bad-date,INVALID_DATE,,0
+U0018083,,Control,Social,New,Mobile,1,1,0,0.0,1.5,1,France,Campaign D,18084,bad-date,INVALID_DATE,,0
+U0018208,2026-02-17,Treatment,Paid Search,At Risk,Desktop,2,-1,0,0.0,1.89,1,Germany,Campaign C,18209,2026-02-17,NEGATIVE_CLICKS,,0
+U0018448,2026-01-15,Control,Social,Loyal,Desktop,3,-1,0,0.0,1.6,1,France,Campaign B,18449,2026-01-15,NEGATIVE_CLICKS,,0
+U0018735,,Treatment,Display,Returning,Mobile,2,1,0,0.0,2.46,1,Germany,Campaign A,18736,bad-date,INVALID_DATE,,0
+U0018813,,Treatment,Display,Loyal,Mobile,3,1,0,0.0,5.29,1,France,Campaign D,18814,bad-date,INVALID_DATE,,0
+U0018953,2026-01-30,Control,Paid Search,Loyal,Desktop,8,-1,0,0.0,8.54,1,Ireland,Campaign B,18954,2026-01-30,NEGATIVE_CLICKS,,0
+U0019035,,Treatment,Paid Search,New,Mobile,5,2,0,0.0,1.07,1,France,Campaign D,19036,bad-date,INVALID_DATE,,0
+U0019058,2026-01-10,Control,SMS,New,Mobile,4,-1,0,0.0,3.74,1,UK,Campaign B,19059,2026-01-10,NEGATIVE_CLICKS,,0
+U0019129,,Treatment,Email,New,Desktop,1,0,0,0.0,1.2,1,Ireland,Campaign A,19130,bad-date,INVALID_DATE,,0
+U0019217,,Treatment,Paid Search,Loyal,Mobile,4,0,0,0.0,2.25,1,Ireland,Campaign B,19218,bad-date,INVALID_DATE,,0
+U0019252,,Control,Email,Returning,Desktop,7,1,0,0.0,7.03,1,Germany,Campaign D,19253,bad-date,INVALID_DATE,,0
+U0019257,2026-02-26,Treatment,Email,New,Mobile,7,-1,0,0.0,11.13,1,France,Campaign A,19258,2026-02-26,NEGATIVE_CLICKS,,0
+U0019735,2026-01-19,Treatment,Email,Loyal,Desktop,2,-1,1,37.55,2.85,1,Ireland,Campaign D,19736,2026-01-19,NEGATIVE_CLICKS,,0
+U0020105,2026-01-07,Control,Email,At Risk,Desktop,6,-1,0,0.0,1.54,1,France,Campaign C,20106,2026-01-07,NEGATIVE_CLICKS,,0
+U0020296,,Control,Paid Search,Returning,Mobile,6,2,0,0.0,11.14,1,UK,Campaign B,20297,bad-date,INVALID_DATE,,0
+U0020492,2026-02-17,Treatment,Paid Search,New,Mobile,7,-1,0,0.0,2.13,1,Germany,Campaign B,20493,2026-02-17,NEGATIVE_CLICKS,,0
+U0020531,,Control,Paid Search,Returning,Mobile,7,0,0,0.0,10.72,1,UK,Campaign B,20532,bad-date,INVALID_DATE,,0
+U0020567,2026-01-22,Treatment,Paid Search,Returning,Mobile,6,-1,0,0.0,0.97,1,Germany,Campaign B,20568,2026-01-22,NEGATIVE_CLICKS,,0
+U0020876,,Treatment,Email,At Risk,Desktop,6,0,0,0.0,3.27,1,France,Campaign A,20877,bad-date,INVALID_DATE,,0
+U0020883,,Control,Paid Search,Returning,Desktop,8,1,0,0.0,11.2,1,Ireland,Campaign B,20884,bad-date,INVALID_DATE,,0
+U0020907,2026-01-15,Treatment,Social,Returning,Mobile,1,-1,0,0.0,1.82,1,France,Campaign D,20908,2026-01-15,NEGATIVE_CLICKS,,0
+U0020943,2026-02-27,Treatment,Email,Returning,Mobile,2,-1,0,0.0,3.55,1,UK,Campaign B,20944,2026-02-27,NEGATIVE_CLICKS,,0
+U0020972,2026-03-17,Control,Email,New,Desktop,3,-1,0,0.0,3.86,1,France,Campaign C,20973,2026-03-17,NEGATIVE_CLICKS,,0
+U0021061,,Control,Display,New,Desktop,1,0,0,0.0,1.31,1,Ireland,Campaign D,21062,bad-date,INVALID_DATE,,0
+U0021615,2026-01-08,Control,Social,New,Mobile,7,-1,0,0.0,6.38,1,UK,Campaign D,21616,2026-01-08,NEGATIVE_CLICKS,,0
+U0021817,,Treatment,Paid Search,New,Desktop,7,1,0,0.0,1.07,1,Germany,Campaign A,21818,bad-date,INVALID_DATE,,0
+U0022448,,Control,Email,Returning,Mobile,8,3,0,0.0,12.24,1,UK,Campaign B,22449,bad-date,INVALID_DATE,,0
+U0022740,2026-01-02,Control,Social,Loyal,Desktop,8,-1,1,230.03,1.82,1,Ireland,Campaign A,22741,2026-01-02,NEGATIVE_CLICKS,,0
+U0022888,,Treatment,Display,Returning,Desktop,5,1,0,0.0,3.81,1,France,Campaign C,22889,bad-date,INVALID_DATE,,0
+U0022936,,Treatment,Paid Search,Returning,Mobile,6,1,0,0.0,7.73,1,Ireland,Campaign B,22937,bad-date,INVALID_DATE,,0
+U0023051,,Control,SMS,At Risk,Mobile,3,1,0,0.0,1.48,1,Ireland,Campaign B,23052,bad-date,INVALID_DATE,,0
+U0023117,2026-01-05,Treatment,Social,New,Mobile,8,-1,0,0.0,6.57,1,Ireland,Campaign B,23118,2026-01-05,NEGATIVE_CLICKS,,0
+U0023193,2026-02-18,Control,Social,New,Desktop,1,-1,0,0.0,1.12,1,Germany,Campaign B,23194,2026-02-18,NEGATIVE_CLICKS,,0
+U0023241,2026-01-05,Treatment,Email,Loyal,Mobile,6,-1,0,0.0,0.84,1,UK,Campaign B,23242,2026-01-05,NEGATIVE_CLICKS,,0
+U0023343,,Treatment,Email,Returning,Mobile,3,0,0,0.0,1.23,1,Ireland,Campaign D,23344,bad-date,INVALID_DATE,,0
+U0023928,2026-03-13,Treatment,Email,Loyal,Mobile,8,-1,0,0.0,11.8,1,UK,Campaign D,23929,2026-03-13,NEGATIVE_CLICKS,,0
+U0024175,2026-03-07,Treatment,SMS,At Risk,Desktop,4,-1,0,0.0,6.04,1,Ireland,Campaign D,24176,2026-03-07,NEGATIVE_CLICKS,,0
+U0024203,,Treatment,Paid Search,Loyal,Mobile,5,1,1,25.48,7.02,1,Ireland,Campaign D,24204,bad-date,INVALID_DATE,,0
+U0024268,,Treatment,Paid Search,New,Mobile,3,0,0,0.0,4.67,1,Ireland,Campaign C,24269,bad-date,INVALID_DATE,,0
+U0024444,2026-03-15,Treatment,Email,At Risk,Desktop,8,-1,0,0.0,3.77,1,UK,Campaign C,24445,2026-03-15,NEGATIVE_CLICKS,,0
+U0024660,2026-01-01,Control,Paid Search,Returning,Mobile,5,-1,0,0.0,1.79,1,Germany,Campaign A,24661,2026-01-01,NEGATIVE_CLICKS,,0
+U0024676,2026-02-02,Control,Social,Loyal,Desktop,5,-1,0,0.0,1.9,1,Germany,Campaign D,24677,2026-02-02,NEGATIVE_CLICKS,,0
+U0024835,2026-02-10,Control,Display,Loyal,Desktop,6,-1,0,0.0,7.94,1,UK,Campaign B,24836,2026-02-10,NEGATIVE_CLICKS,,0
+U0024979,2026-03-26,Control,Paid Search,New,Mobile,5,-1,1,147.65,5.33,1,UK,Campaign D,24980,2026-03-26,NEGATIVE_CLICKS,,0
+U0025017,2026-01-01,Control,Email,New,Desktop,1,-1,0,0.0,1.42,1,UK,Campaign A,25018,2026-01-01,NEGATIVE_CLICKS,,0
+U0025022,2026-03-08,Control,Paid Search,New,Mobile,7,-1,0,0.0,7.96,1,Ireland,Campaign C,25023,2026-03-08,NEGATIVE_CLICKS,,0
+U0025129,,Treatment,Paid Search,At Risk,Mobile,5,0,0,0.0,8.93,1,UK,Campaign B,25130,bad-date,INVALID_DATE,,0
+U0025175,,Control,Display,New,Tablet,5,1,0,0.0,8.21,1,UK,Campaign A,25176,bad-date,INVALID_DATE,,0
+U0025451,2026-02-24,Treatment,Email,Loyal,Desktop,4,-1,0,0.0,6.24,1,Ireland,Campaign A,25452,2026-02-24,NEGATIVE_CLICKS,,0
+U0025584,2026-02-16,Treatment,Paid Search,Loyal,Mobile,1,-1,0,0.0,1.48,1,UK,Campaign B,25585,2026-02-16,NEGATIVE_CLICKS,,0
+U0025697,,Control,SMS,Returning,Desktop,6,0,0,0.0,4.06,1,Germany,Campaign D,25698,bad-date,INVALID_DATE,,0
+U0025713,,Treatment,Email,Returning,Desktop,7,3,0,0.0,12.17,1,Ireland,Campaign D,25714,bad-date,INVALID_DATE,,0
+U0025913,2026-01-08,Control,Paid Search,Returning,Desktop,3,-1,1,83.59,1.09,1,Ireland,Campaign A,25914,2026-01-08,NEGATIVE_CLICKS,,0
+U0025931,,Control,Email,Loyal,Desktop,3,0,0,0.0,0.59,1,France,Campaign A,25932,bad-date,INVALID_DATE,,0
+U0025943,,Control,Social,New,Mobile,8,2,0,0.0,9.84,1,UK,Campaign B,25944,bad-date,INVALID_DATE,,0
+U0025973,2026-01-20,Control,Email,New,Desktop,7,-1,0,0.0,9.54,1,UK,Campaign A,25974,2026-01-20,NEGATIVE_CLICKS,,0
+U0026124,,Treatment,Social,New,Mobile,8,3,0,0.0,14.39,1,Germany,Campaign B,26125,bad-date,INVALID_DATE,,0
+U0026583,2026-03-03,Control,Display,Returning,Mobile,6,-1,0,0.0,3.93,1,Ireland,Campaign C,26584,2026-03-03,NEGATIVE_CLICKS,,0
+U0026919,,Control,Paid Search,Returning,Mobile,8,2,0,0.0,3.67,1,Germany,Campaign D,26920,bad-date,INVALID_DATE,,0
+U0026938,2026-03-21,Treatment,Social,Loyal,Mobile,3,-1,0,0.0,3.45,1,Germany,Campaign B,26939,2026-03-21,NEGATIVE_CLICKS,,0
+U0026988,2026-03-16,Treatment,Email,New,Mobile,4,-1,0,0.0,7.03,1,Ireland,Campaign B,26989,2026-03-16,NEGATIVE_CLICKS,,0
+U0027005,2026-03-04,Control,Paid Search,Loyal,Desktop,2,-1,0,0.0,2.54,1,Germany,Campaign D,27006,2026-03-04,NEGATIVE_CLICKS,,0
+U0027015,,Treatment,SMS,At Risk,Mobile,5,0,0,0.0,8.4,1,France,Campaign A,27016,bad-date,INVALID_DATE,,0
+U0027086,,Control,Paid Search,Loyal,Mobile,6,1,0,0.0,5.12,1,France,Campaign B,27087,bad-date,INVALID_DATE,,0
+U0027262,,Treatment,Paid Search,New,Desktop,8,1,1,58.83,6.91,1,Ireland,Campaign D,27263,bad-date,INVALID_DATE,,0
+U0027288,,Control,Email,New,Mobile,6,0,0,0.0,10.46,1,Ireland,Campaign A,27289,bad-date,INVALID_DATE,,0
+U0027324,,Treatment,Display,Returning,Desktop,7,2,0,0.0,5.5,1,Germany,Campaign C,27325,bad-date,INVALID_DATE,,0
+U0027390,2026-03-24,Control,Email,Returning,Mobile,8,-1,0,0.0,3.22,1,UK,Campaign D,27391,2026-03-24,NEGATIVE_CLICKS,,0
+U0027424,2026-02-27,Control,Display,Returning,Mobile,5,-1,0,0.0,2.6,1,Ireland,Campaign D,27425,2026-02-27,NEGATIVE_CLICKS,,0
+U0027761,2026-03-26,Treatment,Email,New,Desktop,6,-1,0,0.0,6.38,1,France,Campaign A,27762,2026-03-26,NEGATIVE_CLICKS,,0
+U0027919,2026-02-27,Control,Email,Loyal,Mobile,5,-1,0,0.0,6.79,1,Ireland,Campaign B,27920,2026-02-27,NEGATIVE_CLICKS,,0
+U0027931,,Treatment,Email,At Risk,Mobile,8,2,0,0.0,8.93,1,Ireland,Campaign B,27932,bad-date,INVALID_DATE,,0
+U0028847,2026-02-19,Control,Email,Returning,Mobile,3,-1,0,0.0,2.07,1,France,Campaign A,28848,2026-02-19,NEGATIVE_CLICKS,,0
+U0029012,,Treatment,Paid Search,At Risk,Mobile,3,0,1,36.65,3.51,1,France,Campaign B,29013,bad-date,INVALID_DATE,,1
+U0029085,,Control,Email,New,Mobile,1,0,0,0.0,1.28,1,Ireland,Campaign C,29086,bad-date,INVALID_DATE,,0
+U0029111,,Treatment,Paid Search,New,Desktop,2,1,1,64.11,1.36,1,Germany,Campaign B,29112,bad-date,INVALID_DATE,,0
+U0029172,2026-03-15,Treatment,Email,New,Mobile,2,-1,0,0.0,2.24,1,France,Campaign A,29173,2026-03-15,NEGATIVE_CLICKS,,0
+U0029669,2026-01-07,Control,Paid Search,At Risk,Mobile,7,-1,0,0.0,8.55,1,France,Campaign B,29670,2026-01-07,NEGATIVE_CLICKS,,0
+U0029688,,Control,Email,Loyal,Desktop,1,0,1,110.55,1.39,1,Ireland,Campaign D,29689,bad-date,INVALID_DATE,,1
+U0029832,2026-02-14,Treatment,Paid Search,New,Desktop,5,-1,0,0.0,1.15,1,UK,Campaign D,29833,2026-02-14,NEGATIVE_CLICKS,,0
+U0029893,2026-02-21,Treatment,Email,New,Desktop,7,-1,0,0.0,5.03,1,UK,Campaign A,29894,2026-02-21,NEGATIVE_CLICKS,,0
+U0030513,2026-01-29,Treatment,Paid Search,Returning,Mobile,8,-1,0,0.0,11.93,1,France,Campaign D,30514,2026-01-29,NEGATIVE_CLICKS,,0
+U0030520,,Control,Email,New,Mobile,2,0,0,0.0,2.1,1,France,Campaign C,30521,bad-date,INVALID_DATE,,0
+U0030811,2026-02-09,Treatment,Email,Returning,Mobile,6,-1,0,0.0,3.99,1,Ireland,Campaign A,30812,2026-02-09,NEGATIVE_CLICKS,,0
+U0030984,2026-02-21,Control,Paid Search,New,Mobile,7,-1,1,42.16,2.05,1,Ireland,Campaign D,30985,2026-02-21,NEGATIVE_CLICKS,,0
+U0031157,2026-01-29,Treatment,Email,New,Mobile,4,-1,0,0.0,1.89,1,Germany,Campaign A,31158,2026-01-29,NEGATIVE_CLICKS,,0
+U0031366,2026-03-03,Control,Display,New,Mobile,3,-1,1,136.13,5.16,1,Ireland,Campaign B,31367,2026-03-03,NEGATIVE_CLICKS,,0
+U0031723,2026-01-06,Control,Display,Returning,Desktop,6,-1,0,0.0,8.41,1,Ireland,Campaign B,31724,2026-01-06,NEGATIVE_CLICKS,,0
+U0031862,,Control,Paid Search,Returning,Mobile,6,0,0,0.0,4.63,1,Ireland,Campaign B,31863,bad-date,INVALID_DATE,,0
+U0031882,2026-03-19,Control,SMS,New,Mobile,6,-1,0,0.0,3.24,1,France,Campaign C,31883,2026-03-19,NEGATIVE_CLICKS,,0
+U0032141,2026-02-01,Control,Display,Returning,Desktop,6,-1,0,0.0,3.7,1,UK,Campaign B,32142,2026-02-01,NEGATIVE_CLICKS,,0
+U0032512,,Control,Paid Search,New,Mobile,7,1,0,0.0,12.46,1,Germany,Campaign A,32513,bad-date,INVALID_DATE,,0
+U0032562,,Treatment,Social,Returning,Mobile,3,0,1,134.63,0.7,1,UK,Campaign B,32563,bad-date,INVALID_DATE,,1
+U0032651,,Control,Display,Loyal,Desktop,3,0,0,0.0,2.82,1,UK,Campaign B,32652,bad-date,INVALID_DATE,,0
+U0032875,2026-01-27,Control,Social,Returning,Mobile,1,-1,0,0.0,1.88,1,Germany,Campaign B,32876,2026-01-27,NEGATIVE_CLICKS,,0
+U0032907,2026-01-31,Treatment,Display,At Risk,Desktop,5,-1,0,0.0,8.02,1,UK,Campaign A,32908,2026-01-31,NEGATIVE_CLICKS,,0
+U0033130,2026-03-29,Treatment,Email,Returning,Desktop,5,-1,0,0.0,6.46,1,Ireland,Campaign D,33131,2026-03-29,NEGATIVE_CLICKS,,0
+U0033208,2026-02-13,Control,Paid Search,Loyal,Mobile,7,-1,0,0.0,10.3,1,Ireland,Campaign A,33209,2026-02-13,NEGATIVE_CLICKS,,0
+U0033279,2026-03-04,Treatment,Paid Search,New,Desktop,1,-1,0,0.0,1.28,1,Ireland,Campaign D,33280,2026-03-04,NEGATIVE_CLICKS,,0
+U0033392,,Control,Paid Search,At Risk,Mobile,4,0,1,20.96,5.33,1,Ireland,Campaign D,33393,bad-date,INVALID_DATE,,1
+U0033530,2026-03-16,Treatment,Email,New,Mobile,7,-1,0,0.0,10.15,1,Germany,Campaign A,33531,2026-03-16,NEGATIVE_CLICKS,,0
+U0033588,2026-01-16,Treatment,SMS,Returning,Desktop,7,-1,0,0.0,7.94,1,France,Campaign D,33589,2026-01-16,NEGATIVE_CLICKS,,0
+U0033829,2026-01-11,Treatment,Email,At Risk,Desktop,3,-1,1,34.66,2.9,1,Germany,Campaign A,33830,2026-01-11,NEGATIVE_CLICKS,,0
+U0033923,2026-02-12,Treatment,Display,At Risk,Mobile,3,-1,0,0.0,3.08,1,Germany,Campaign A,33924,2026-02-12,NEGATIVE_CLICKS,,0
+U0034291,,Control,Email,At Risk,Mobile,2,1,0,0.0,3.55,1,Ireland,Campaign A,34292,bad-date,INVALID_DATE,,0
+U0034783,,Control,SMS,New,Desktop,5,0,1,135.32,2.74,1,UK,Campaign B,34784,bad-date,INVALID_DATE,,1
+U0034794,2026-01-03,Control,Social,New,Mobile,2,-1,0,0.0,2.25,1,Germany,Campaign C,34795,2026-01-03,NEGATIVE_CLICKS,,0
+U0034956,,Treatment,Email,Loyal,Mobile,2,0,0,0.0,2.63,1,France,Campaign C,34957,bad-date,INVALID_DATE,,0
+U0035078,2026-02-28,Control,Display,Loyal,Mobile,7,-1,0,0.0,4.89,1,France,Campaign B,35079,2026-02-28,NEGATIVE_CLICKS,,0
+U0035500,2026-02-13,Treatment,Paid Search,Returning,Mobile,3,-1,0,0.0,4.59,1,Germany,Campaign A,35501,2026-02-13,NEGATIVE_CLICKS,,0
+U0035503,2026-02-06,Treatment,Email,New,Mobile,6,-1,0,0.0,5.52,1,France,Campaign C,35504,2026-02-06,NEGATIVE_CLICKS,,0
+U0035576,2026-03-17,Treatment,Social,New,Mobile,3,-1,0,0.0,4.33,1,Ireland,Campaign C,35577,2026-03-17,NEGATIVE_CLICKS,,0
+U0036238,,Control,SMS,Loyal,Desktop,4,0,0,0.0,2.96,1,France,Campaign A,36239,bad-date,INVALID_DATE,,0
+U0036397,,Control,Email,Returning,Mobile,4,0,0,0.0,5.17,1,UK,Campaign C,36398,bad-date,INVALID_DATE,,0
+U0036448,,Treatment,Email,New,Desktop,3,0,0,0.0,2.07,1,UK,Campaign B,36449,bad-date,INVALID_DATE,,0
+U0036708,,Treatment,Social,Returning,Mobile,6,2,0,0.0,0.66,1,UK,Campaign C,36709,bad-date,INVALID_DATE,,0
+U0036792,2026-02-25,Control,Display,Returning,Mobile,3,-1,0,0.0,2.21,1,UK,Campaign D,36793,2026-02-25,NEGATIVE_CLICKS,,0
+U0036871,2026-02-17,Control,Social,Returning,Mobile,3,-1,1,15.03,2.6,1,Germany,Campaign B,36872,2026-02-17,NEGATIVE_CLICKS,,0
+U0036911,2026-02-26,Treatment,Email,Returning,Desktop,5,-1,0,0.0,7.55,1,Germany,Campaign D,36912,2026-02-26,NEGATIVE_CLICKS,,0
+U0036912,2026-01-03,Treatment,Paid Search,New,Tablet,8,-1,0,0.0,14.39,1,Germany,Campaign A,36913,2026-01-03,NEGATIVE_CLICKS,,0
+U0036939,2026-02-11,Control,Paid Search,New,Mobile,8,-1,0,0.0,10.97,1,Ireland,Campaign B,36940,2026-02-11,NEGATIVE_CLICKS,,0
+U0037009,2026-02-07,Treatment,Social,Returning,Desktop,7,-1,0,0.0,9.14,1,France,Campaign A,37010,2026-02-07,NEGATIVE_CLICKS,,0
+U0037045,2026-01-26,Control,Social,Returning,Mobile,2,-1,0,0.0,0.3,1,Germany,Campaign A,37046,2026-01-26,NEGATIVE_CLICKS,,0
+U0037096,2026-03-10,Control,Email,New,Mobile,7,-1,0,0.0,6.98,1,UK,Campaign D,37097,2026-03-10,NEGATIVE_CLICKS,,0
+U0037111,,Treatment,Email,New,Tablet,2,0,0,0.0,0.27,1,France,Campaign B,37112,bad-date,INVALID_DATE,,0
+U0037237,,Control,Social,Returning,Desktop,2,1,0,0.0,0.76,1,Germany,Campaign D,37238,bad-date,INVALID_DATE,,0
+U0037377,,Control,Social,Returning,Desktop,6,1,0,0.0,9.75,1,Ireland,Campaign A,37378,bad-date,INVALID_DATE,,0
+U0037398,2026-03-02,Control,Social,New,Mobile,4,-1,0,0.0,6.7,1,Germany,Campaign B,37399,2026-03-02,NEGATIVE_CLICKS,,0
+U0037408,,Treatment,Display,New,Mobile,4,1,0,0.0,0.88,1,Ireland,Campaign B,37409,bad-date,INVALID_DATE,,0
+U0037702,2026-03-12,Control,Social,New,Desktop,7,-1,0,0.0,9.24,1,Germany,Campaign B,37703,2026-03-12,NEGATIVE_CLICKS,,0
+U0037750,,Treatment,Display,Returning,Mobile,5,1,0,0.0,4.5,1,Germany,Campaign D,37751,bad-date,INVALID_DATE,,0
+U0037940,2026-02-19,Control,Email,Returning,Tablet,7,-1,0,0.0,6.9,1,Ireland,Campaign A,37941,2026-02-19,NEGATIVE_CLICKS,,0
+U0037997,2026-01-06,Control,Paid Search,Returning,Mobile,1,-1,0,0.0,1.84,1,UK,Campaign A,37998,2026-01-06,NEGATIVE_CLICKS,,0
+U0038022,,Control,Social,New,Desktop,2,1,0,0.0,1.56,1,France,Campaign C,38023,bad-date,INVALID_DATE,,0
+U0038157,2026-01-17,Control,SMS,Returning,Desktop,5,-1,0,0.0,5.18,1,Germany,Campaign A,38158,2026-01-17,NEGATIVE_CLICKS,,0
+U0038170,2026-03-14,Control,Email,Loyal,Desktop,8,-1,0,0.0,7.84,1,UK,Campaign C,38171,2026-03-14,NEGATIVE_CLICKS,,0
+U0038185,2026-02-23,Treatment,SMS,New,Tablet,7,-1,0,0.0,8.44,1,UK,Campaign C,38186,2026-02-23,NEGATIVE_CLICKS,,0
+U0038262,,Control,Social,New,Mobile,1,0,0,0.0,0.64,1,France,Campaign A,38263,bad-date,INVALID_DATE,,0
+U0038283,2026-01-16,Treatment,Paid Search,At Risk,Mobile,7,-1,0,0.0,4.61,1,Germany,Campaign C,38284,2026-01-16,NEGATIVE_CLICKS,,0
+U0038688,2026-03-16,Treatment,Paid Search,Returning,Mobile,5,-1,0,0.0,4.72,1,Ireland,Campaign D,38689,2026-03-16,NEGATIVE_CLICKS,,0
+U0039029,,Treatment,Paid Search,New,Mobile,3,0,0,0.0,2.14,1,France,Campaign D,39030,bad-date,INVALID_DATE,,0
+U0039103,2026-01-30,Control,Email,Returning,Mobile,7,-1,0,0.0,7.04,1,Germany,Campaign D,39104,2026-01-30,NEGATIVE_CLICKS,,0
+U0039241,,Control,Email,Loyal,Desktop,1,0,0,0.0,1.36,1,Ireland,Campaign A,39242,bad-date,INVALID_DATE,,0
+U0039343,2026-03-26,Treatment,Paid Search,New,Mobile,3,-1,0,0.0,5.6,1,France,Campaign C,39344,2026-03-26,NEGATIVE_CLICKS,,0
+U0039651,2026-02-14,Treatment,Email,Returning,Mobile,8,-1,0,0.0,1.08,1,Ireland,Campaign C,39652,2026-02-14,NEGATIVE_CLICKS,,0
+U0039802,2026-02-02,Treatment,Email,Loyal,Desktop,3,-1,0,0.0,3.19,1,UK,Campaign B,39803,2026-02-02,NEGATIVE_CLICKS,,0
+U0039869,2026-02-24,Control,SMS,New,Mobile,4,-1,0,0.0,3.0,1,UK,Campaign D,39870,2026-02-24,NEGATIVE_CLICKS,,0
+U0040299,2026-03-19,Control,Display,New,Mobile,7,-1,0,0.0,7.37,1,Germany,Campaign A,40300,2026-03-19,NEGATIVE_CLICKS,,0
+U0040421,2026-01-31,Control,Paid Search,Returning,Mobile,2,-1,0,0.0,2.38,1,Germany,Campaign B,40422,2026-01-31,NEGATIVE_CLICKS,,0
+U0041003,2026-01-12,Control,Social,Returning,Tablet,3,-1,0,0.0,1.06,1,Germany,Campaign B,41004,2026-01-12,NEGATIVE_CLICKS,,0
+U0041560,,Control,Email,New,Desktop,7,0,0,0.0,4.01,1,France,Campaign C,41561,bad-date,INVALID_DATE,,0
+U0041612,,Control,SMS,Returning,Tablet,6,0,0,0.0,2.82,1,France,Campaign B,41613,bad-date,INVALID_DATE,,0
+U0041618,2026-03-21,Control,Social,New,Mobile,5,-1,0,0.0,5.48,1,France,Campaign B,41619,2026-03-21,NEGATIVE_CLICKS,,0
+U0041639,2026-03-31,Control,Display,New,Mobile,3,-1,0,0.0,0.38,1,Ireland,Campaign C,41640,2026-03-31,NEGATIVE_CLICKS,,0
+U0041669,,Treatment,Email,New,Mobile,6,1,0,0.0,6.54,1,UK,Campaign C,41670,bad-date,INVALID_DATE,,0
+U0041688,2026-01-30,Control,Paid Search,Returning,Desktop,3,-1,0,0.0,2.16,1,Germany,Campaign C,41689,2026-01-30,NEGATIVE_CLICKS,,0
+U0041809,2026-03-27,Control,Email,Loyal,Desktop,2,-1,0,0.0,1.82,1,Ireland,Campaign A,41810,2026-03-27,NEGATIVE_CLICKS,,0
+U0041968,2026-02-22,Treatment,Social,New,Mobile,5,-1,0,0.0,9.1,1,Germany,Campaign C,41969,2026-02-22,NEGATIVE_CLICKS,,0
+U0041979,2026-02-18,Control,Paid Search,Returning,Desktop,8,-1,0,0.0,6.65,1,Germany,Campaign C,41980,2026-02-18,NEGATIVE_CLICKS,,0
+U0042114,,Control,Paid Search,Loyal,Desktop,3,1,1,33.41,4.01,1,France,Campaign A,42115,bad-date,INVALID_DATE,,0
+U0042290,2026-02-15,Treatment,Social,New,Desktop,8,-1,0,0.0,5.18,1,UK,Campaign B,42291,2026-02-15,NEGATIVE_CLICKS,,0
+U0042330,,Treatment,SMS,New,Mobile,6,2,0,0.0,7.35,1,UK,Campaign C,42331,bad-date,INVALID_DATE,,0
+U0042487,2026-02-24,Treatment,Email,Returning,Desktop,2,-1,0,0.0,1.38,1,France,Campaign A,42488,2026-02-24,NEGATIVE_CLICKS,,0
+U0042517,,Treatment,SMS,At Risk,Mobile,7,0,0,0.0,6.55,1,France,Campaign C,42518,bad-date,INVALID_DATE,,0
+U0042534,2026-01-01,Control,Display,At Risk,Mobile,5,-1,0,0.0,4.04,1,Germany,Campaign C,42535,2026-01-01,NEGATIVE_CLICKS,,0
+U0042578,,Control,Email,Returning,Mobile,1,0,0,0.0,0.73,1,UK,Campaign C,42579,bad-date,INVALID_DATE,,0
+U0042820,2026-02-23,Treatment,Display,Returning,Desktop,2,-1,0,0.0,1.5,1,UK,Campaign B,42821,2026-02-23,NEGATIVE_CLICKS,,0
+U0042848,,Control,Social,Returning,Desktop,3,0,0,0.0,2.86,1,France,Campaign C,42849,bad-date,INVALID_DATE,,0
+U0042975,,Treatment,Display,Returning,Desktop,2,0,0,0.0,3.61,1,Ireland,Campaign D,42976,bad-date,INVALID_DATE,,0
+U0043072,2026-03-06,Treatment,Paid Search,Returning,Mobile,4,-1,0,0.0,5.84,1,UK,Campaign C,43073,2026-03-06,NEGATIVE_CLICKS,,0
+U0043117,,Control,Email,Returning,Mobile,2,0,0,0.0,2.34,1,Ireland,Campaign C,43118,bad-date,INVALID_DATE,,0
+U0043159,,Control,SMS,New,Mobile,5,0,0,0.0,2.66,1,Germany,Campaign C,43160,bad-date,INVALID_DATE,,0
+U0043535,,Control,Social,Returning,Desktop,4,1,0,0.0,4.92,1,Ireland,Campaign D,43536,bad-date,INVALID_DATE,,0
+U0043641,,Control,Email,New,Desktop,2,0,0,0.0,1.89,1,Germany,Campaign B,43642,bad-date,INVALID_DATE,,0
+U0043710,2026-02-22,Treatment,Email,Loyal,Mobile,7,-1,0,0.0,9.68,1,Germany,Campaign C,43711,2026-02-22,NEGATIVE_CLICKS,,0
+U0043812,,Control,Email,Returning,Mobile,5,0,0,0.0,7.54,1,France,Campaign B,43813,bad-date,INVALID_DATE,,0
+U0044458,,Control,Email,New,Desktop,5,0,1,42.2,4.83,1,France,Campaign D,44459,bad-date,INVALID_DATE,,1
+U0044474,,Control,SMS,New,Mobile,2,1,0,0.0,3.29,1,Germany,Campaign B,44475,bad-date,INVALID_DATE,,0
+U0044605,,Control,Email,Returning,Desktop,8,0,0,0.0,0.73,1,France,Campaign D,44606,bad-date,INVALID_DATE,,0
+U0044786,,Treatment,Email,Returning,Desktop,8,2,0,0.0,14.2,1,UK,Campaign C,44787,bad-date,INVALID_DATE,,0
+U0044849,,Control,Social,Returning,Mobile,7,1,0,0.0,5.08,1,Germany,Campaign D,44850,bad-date,INVALID_DATE,,0
+U0044882,,Treatment,Paid Search,New,Desktop,2,0,0,0.0,3.42,1,UK,Campaign B,44883,bad-date,INVALID_DATE,,0
+U0044940,2026-02-08,Treatment,Display,Returning,Desktop,4,-1,0,0.0,6.63,1,UK,Campaign B,44941,2026-02-08,NEGATIVE_CLICKS,,0
+U0045167,2026-02-12,Control,Paid Search,New,Desktop,4,-1,0,0.0,5.05,1,France,Campaign B,45168,2026-02-12,NEGATIVE_CLICKS,,0
+U0045474,,Treatment,Email,At Risk,Desktop,4,0,0,0.0,0.35,1,Germany,Campaign C,45475,bad-date,INVALID_DATE,,0
+U0045572,,Control,Paid Search,Loyal,Desktop,4,1,1,16.25,2.64,1,France,Campaign D,45573,bad-date,INVALID_DATE,,0
+U0045679,,Treatment,Display,New,Mobile,4,1,0,0.0,4.84,1,Germany,Campaign B,45680,bad-date,INVALID_DATE,,0
+U0045843,2026-01-20,Treatment,Email,New,Mobile,2,-1,0,0.0,3.34,1,Ireland,Campaign A,45844,2026-01-20,NEGATIVE_CLICKS,,0
+U0045846,2026-01-09,Control,Email,Loyal,Mobile,2,-1,0,0.0,0.53,1,UK,Campaign B,45847,2026-01-09,NEGATIVE_CLICKS,,0
+U0045858,,Control,Email,Returning,Mobile,3,0,0,0.0,3.0,1,UK,Campaign C,45859,bad-date,INVALID_DATE,,0
+U0046055,2026-01-22,Control,Social,New,Mobile,6,-1,0,0.0,3.17,1,France,Campaign B,46056,2026-01-22,NEGATIVE_CLICKS,,0
+U0046465,2026-03-12,Treatment,Paid Search,Loyal,Mobile,6,-1,0,0.0,5.77,1,France,Campaign C,46466,2026-03-12,NEGATIVE_CLICKS,,0
+U0046594,2026-03-11,Control,Email,Loyal,Mobile,8,-1,0,0.0,5.02,1,Ireland,Campaign C,46595,2026-03-11,NEGATIVE_CLICKS,,0
+U0046609,2026-01-21,Control,Email,New,Mobile,1,-1,0,0.0,0.82,1,Germany,Campaign A,46610,2026-01-21,NEGATIVE_CLICKS,,0
+U0046799,,Treatment,Paid Search,Returning,Mobile,3,1,0,0.0,1.06,1,Germany,Campaign C,46800,bad-date,INVALID_DATE,,0
+U0046903,2026-03-28,Control,Social,New,Desktop,4,-1,0,0.0,6.6,1,Ireland,Campaign A,46904,2026-03-28,NEGATIVE_CLICKS,,0
+U0047196,2026-02-28,Control,Social,New,Mobile,5,-1,0,0.0,7.82,1,France,Campaign C,47197,2026-02-28,NEGATIVE_CLICKS,,0
+U0047514,,Treatment,Social,At Risk,Desktop,4,0,0,0.0,2.6,1,Germany,Campaign A,47515,bad-date,INVALID_DATE,,0
+U0047534,,Control,Email,Returning,Mobile,8,0,0,0.0,7.6,1,Ireland,Campaign C,47535,bad-date,INVALID_DATE,,0
+U0047551,2026-02-12,Control,SMS,New,Mobile,2,-1,0,0.0,2.54,1,UK,Campaign C,47552,2026-02-12,NEGATIVE_CLICKS,,0
+U0047763,2026-03-08,Treatment,Social,Loyal,Desktop,4,-1,0,0.0,6.06,1,UK,Campaign C,47764,2026-03-08,NEGATIVE_CLICKS,,0
+U0047902,2026-02-13,Control,Email,Loyal,Mobile,5,-1,0,0.0,5.56,1,France,Campaign B,47903,2026-02-13,NEGATIVE_CLICKS,,0
+U0047929,2026-01-11,Control,Paid Search,Returning,Mobile,1,-1,0,0.0,0.55,1,France,Campaign C,47930,2026-01-11,NEGATIVE_CLICKS,,0
+U0048141,,Control,SMS,New,Mobile,6,0,0,0.0,8.57,1,Ireland,Campaign D,48142,bad-date,INVALID_DATE,,0
+U0048183,,Treatment,Email,Loyal,Mobile,1,0,0,0.0,0.72,1,Germany,Campaign B,48184,bad-date,INVALID_DATE,,0
+U0048184,,Treatment,Email,Returning,Desktop,5,1,0,0.0,7.15,1,France,Campaign A,48185,bad-date,INVALID_DATE,,0
+U0048208,,Control,SMS,Loyal,Mobile,7,2,0,-5.0,5.45,1,Germany,Campaign A,48209,bad-date,INVALID_DATE,NEGATIVE_REVENUE,0
+U0048227,,Treatment,Paid Search,Loyal,Mobile,1,0,0,0.0,0.82,1,Germany,Campaign D,48228,bad-date,INVALID_DATE,,0
+U0048325,,Control,Email,At Risk,Mobile,1,0,0,0.0,1.33,1,Germany,Campaign D,48326,bad-date,INVALID_DATE,,0
+U0048556,,Control,Email,New,Mobile,6,0,0,0.0,7.83,1,UK,Campaign B,48557,bad-date,INVALID_DATE,,0
+U0048580,2026-01-17,Control,Social,At Risk,Mobile,1,-1,0,0.0,1.22,1,Ireland,Campaign D,48581,2026-01-17,NEGATIVE_CLICKS,,0
+U0048950,2026-01-13,Treatment,SMS,New,Mobile,8,-1,0,0.0,5.49,1,Ireland,Campaign D,48951,2026-01-13,NEGATIVE_CLICKS,,0
+U0049140,,Control,Email,New,Desktop,1,0,0,0.0,1.49,1,UK,Campaign D,49141,bad-date,INVALID_DATE,,0
+U0049549,,Control,Social,New,Desktop,6,0,0,0.0,3.55,1,Germany,Campaign B,49550,bad-date,INVALID_DATE,,0
+U0049563,2026-03-13,Treatment,SMS,Returning,Mobile,4,-1,0,0.0,6.14,1,France,Campaign C,49564,2026-03-13,NEGATIVE_CLICKS,,0
+U0049679,,Control,Paid Search,At Risk,Mobile,7,0,1,33.99,9.68,1,France,Campaign A,49680,bad-date,INVALID_DATE,,1
+U0049706,2026-03-20,Control,Social,New,Desktop,8,-1,1,62.64,1.26,1,Ireland,Campaign C,49707,2026-03-20,NEGATIVE_CLICKS,,0
+U0049833,2026-02-10,Treatment,Paid Search,New,Mobile,4,-1,0,0.0,3.82,1,Germany,Campaign B,49834,2026-02-10,NEGATIVE_CLICKS,,0
+U0049946,2026-01-19,Treatment,Paid Search,New,Mobile,7,-1,0,0.0,6.22,1,UK,Campaign D,49947,2026-01-19,NEGATIVE_CLICKS,,0
